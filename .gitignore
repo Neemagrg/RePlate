@@ -1,0 +1,40 @@
+
+# Laravel environment and secrets
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Laravel dependencies
+backend/vendor/
+
+# Laravel runtime files
+backend/storage/logs/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
+
+# Database files
+backend/database/*.sqlite
+backend/database/*.sqlite-*
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+backend/public/build/
+
+# Frontend environment files
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
